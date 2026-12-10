@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WHY NOT? — flower bar</title>
+  <meta name="description" content="WHY NOT? flower bar — авторские букеты, пионовидные розы, гортензии, букеты в коробках и открытки.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo__title">WHY NOT?</span>
+        <span class="logo__sub">flower bar</span>
+      </a>
+
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Основное меню">
+        <a href="#categories">1 Сентября</a>
+        <a href="#categories">Букеты</a>
+        <a href="#categories">Пионовидные розы</a>
+        <a href="#categories">Гортензии</a>
+        <a href="#categories">Букеты в коробках</a>
+        <a href="#categories">Открытки</a>
+      </nav>
+
+      <div class="header-auth">
+        <a href="login.html">Вход</a>
+        <a class="btn btn--small" href="register.html">Регистрация</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Баннер -->
+    <section class="hero">
+      <div class="container">
+        <img class="hero__img" src="img/banner.svg" alt="Букет из кремовых роз и гортензий">
+      </div>
+    </section>
+
+    <!-- Галерея -->
+    <section class="gallery" id="categories">
+      <div class="container">
+        <div class="gallery__grid">
+          <div class="gallery__col">
+            <figure class="gallery__item gallery__item--tall">
+              <img src="img/g1.svg" alt="Девушка с букетом и коробкой">
+            </figure>
+            <figure class="gallery__item gallery__item--wide">
+              <img src="img/note.svg" alt="Открытка «Мы разные, но мы об одном»">
+            </figure>
+          </div>
+
+          <div class="gallery__col">
+            <figure class="gallery__item gallery__item--wide">
+              <img src="img/g2.svg" alt="Букет жёлтых роз в бумаге">
+            </figure>
+            <figure class="gallery__item gallery__item--tall">
+              <img src="img/g4.svg" alt="Букет в розовой коробке">
+            </figure>
+          </div>
+
+          <div class="gallery__col">
+            <figure class="gallery__item gallery__item--wide">
+              <img src="img/g3.svg" alt="Голубые и розовые гортензии">
+            </figure>
+            <figure class="gallery__item gallery__item--tall gallery__item--card">
+              <img src="img/g5.svg" alt="Букеты — перейти в каталог">
+              <a class="tile-card" href="#categories">
+                <span class="tile-card__title">Букеты</span>
+                <span class="tile-card__btn">В каталог</span>
+              </a>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container"><hr class="divider"></div>
+
+    <!-- Instagram -->
+    <section class="instagram">
+      <div class="container">
+        <h2 class="section-title">Instagram</h2>
+        <div class="instagram__grid">
+          <figure class="instagram__item"><img src="img/i1.svg" alt="Фото из Instagram 1"></figure>
+          <figure class="instagram__item"><img src="img/i2.svg" alt="Фото из Instagram 2"></figure>
+          <figure class="instagram__item instagram__item--overlay">
+            <img src="img/i3.svg" alt="Фото из Instagram 3">
+            <a class="insta-link" href="https://instagram.com" target="_blank" rel="noopener" aria-label="Мы в Instagram">
+              <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#fff" stroke-width="1.6">
+                <rect x="3" y="3" width="18" height="18" rx="5"/>
+                <circle cx="12" cy="12" r="4.2"/>
+                <circle cx="17.4" cy="6.6" r="1.2" fill="#fff" stroke="none"/>
+              </svg>
+            </a>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <div class="container"><hr class="divider"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__cols">
+        <div class="footer__col">
+          <h3>Магазин</h3>
+          <a href="#categories">Акции и бонусы</a>
+          <a href="#categories">Букеты и боксы</a>
+          <a href="#categories">Свадебная флористика</a>
+          <a href="#categories">Воздушные шары</a>
+          <a href="#categories">Уход</a>
+        </div>
+        <div class="footer__col">
+          <h3>Инфо</h3>
+          <a href="#">О нас</a>
+          <a href="#">Доставка и оплата</a>
+          <a href="#">Услуги</a>
+          <a href="#">Вакансии</a>
+          <a href="#">Политика конфиденциальности</a>
+        </div>
+        <div class="footer__col footer__col--contacts">
+          <h3>Контакты</h3>
+          <p>+7 (999) 456-45-67</p>
+          <p>Время работы: с 9 до 21:00</p>
+          <p>Офис: Проспект 01,<br>улица 22, корпоративо 950</p>
+          <p>hello@whynotflowers.ru</p>
+        </div>
+        <div class="footer__col footer__col--payments">
+          <div class="pay-icons">
+            <span class="pay pay--visa">VISA</span>
+            <span class="pay pay--mc"><i></i><i></i></span>
+            <span class="pay pay--mir">МИР</span>
+            <span class="pay pay--apple"> Pay</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>Все права защищены</p>
+        <div class="socials">
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/>
+              <circle cx="17.4" cy="6.6" r="1.2" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+              <path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2.1 0-3.5 1.3-3.5 3.6V11H8.5v3h2.4v7h2.6z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

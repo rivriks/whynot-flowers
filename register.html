@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Регистрация — WHY NOT? flower bar</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo__title">WHY NOT?</span>
+        <span class="logo__sub">flower bar</span>
+      </a>
+      <div class="header-auth">
+        <a href="index.html">На главную</a>
+        <a class="btn btn--small" href="login.html">Вход</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="auth-section">
+      <div class="container">
+        <div class="auth-card">
+          <h1>Регистрация</h1>
+          <p class="auth-sub">Создайте аккаунт, чтобы оформлять заказы</p>
+
+          <form id="register-form" novalidate>
+            <div class="form-field">
+              <label for="name">Имя</label>
+              <input type="text" id="name" name="name" autocomplete="name" required>
+              <p class="field-error" data-error-for="name"></p>
+            </div>
+
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+              <p class="field-error" data-error-for="email"></p>
+            </div>
+
+            <div class="form-field">
+              <label for="phone">Телефон</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__">
+              <p class="field-error" data-error-for="phone"></p>
+            </div>
+
+            <div class="form-field">
+              <label for="password">Пароль</label>
+              <input type="password" id="password" name="password" autocomplete="new-password" minlength="6" required>
+              <p class="field-error" data-error-for="password"></p>
+            </div>
+
+            <div class="form-field">
+              <label for="password2">Повторите пароль</label>
+              <input type="password" id="password2" name="password2" autocomplete="new-password" required>
+              <p class="field-error" data-error-for="password2"></p>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn" type="submit" id="submit-btn">Зарегистрироваться</button>
+            </div>
+
+            <div class="form-message" id="form-message" role="alert"></div>
+          </form>
+
+          <p class="form-note">Уже есть аккаунт? <a href="login.html">Войти</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>

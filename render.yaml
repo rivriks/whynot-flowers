@@ -1,0 +1,8 @@
+# Конфигурация для Render.com (Blueprint)
+# Render прочитает этот файл автоматически при создании Web Service.
+services:
+  - type: web
+    name: whynot-flowers
+    runtime: node
+    plan: free
+    startCommand: node server.js
