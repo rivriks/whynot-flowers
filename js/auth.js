@@ -80,6 +80,45 @@
     return { status: res.status, body };
   }
 
+  // Демо-режим: сервер недоступен (страница открыта как файл без node server.js).
+  // Пользователи сохраняются в localStorage браузера, чтобы форму можно
+  // было показать в действии; при запущенном сервере данные уходят на сервер.
+  function demoUsers() {
+    try { return JSON.parse(localStorage.getItem('demo-users') || '[]'); }
+    catch { return []; }
+  }
+
+  function demoSave(users) {
+    localStorage.setItem('demo-users', JSON.stringify(users));
+  }
+
+  function demoMode(data) {
+    const users = demoUsers();
+    const email = String(data.email || '').toLowerCase();
+
+    if (isRegister) {
+      if (users.some((u) => u.email === email)) {
+        setFieldError('email', 'Этот email уже сохранён в демо-режиме');
+        showMessage('Демо-режим: пользователь с таким email уже есть в браузере', 'warning');
+        return;
+      }
+      users.push({ name: data.name, email, phone: data.phone || '', password: data.password });
+      demoSave(users);
+      localStorage.setItem('user', JSON.stringify({ name: data.name, email }));
+      showMessage('Демо-режим: сервер не запущен, пользователь сохранён локально в браузере. Запустите «node server.js» и откройте http://localhost:3000, чтобы данные уходили на сервер', 'warning');
+      setTimeout(() => { window.location.href = 'index.html'; }, 2500);
+    } else {
+      const user = users.find((u) => u.email === email && u.password === data.password);
+      if (user) {
+        localStorage.setItem('user', JSON.stringify({ name: user.name, email: user.email }));
+        showMessage('Демо-режим: вход выполнен локально. Запустите «node server.js» и откройте http://localhost:3000 для работы с сервером', 'warning');
+        setTimeout(() => { window.location.href = 'index.html'; }, 2500);
+      } else {
+        showMessage('Демо-режим: пользователь не найден. Сначала зарегистрируйтесь или запустите сервер «node server.js»', 'warning');
+      }
+    }
+  }
+
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     const data = validate();
@@ -111,7 +150,7 @@
         showMessage(body.message || 'Ошибка сервера, попробуйте позже', 'error');
       }
     } catch (err) {
-      showMessage('Не удалось связаться с сервером. Запустите server.js и откройте сайт по адресу http://localhost:3000', 'error');
+      demoMode(data);
     } finally {
       submitBtn.disabled = false;
       submitBtn.textContent = isRegister ? 'Зарегистрироваться' : 'Войти';
