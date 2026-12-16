@@ -1,0 +1,345 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses"
+		xmlns:app="http://v8.1c.ru/8.2/managed-application/core"
+		xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config"
+		xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi"
+		xmlns:ent="http://v8.1c.ru/8.1/data/enterprise"
+		xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform"
+		xmlns:style="http://v8.1c.ru/8.1/data/ui/style"
+		xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system"
+		xmlns:v8="http://v8.1c.ru/8.1/data/core"
+		xmlns:v8ui="http://v8.1c.ru/8.1/data/ui"
+		xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web"
+		xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows"
+		xmlns:xen="http://v8.1c.ru/8.3/xcf/enums"
+		xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef"
+		xmlns:xr="http://v8.1c.ru/8.3/xcf/readable"
+		xmlns:xs="http://www.w3.org/2001/XMLSchema"
+		xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<AccumulationRegister uuid="da73f0ac-5cd7-4bf1-8ecc-8962f180bff4">
+	<InternalInfo>
+		<xr:GeneratedType name="AccumulationRegisterRecord.Продажи" category="Record">
+			<xr:TypeId>bfd1932e-3e7a-42a3-a114-d7077c3c1d96</xr:TypeId>
+			<xr:ValueId>b95ba38b-e47a-4c47-b408-0042450c192a</xr:ValueId>
+		</xr:GeneratedType>
+		<xr:GeneratedType name="AccumulationRegisterManager.Продажи" category="Manager">
+			<xr:TypeId>cdf33a6e-ddcb-4d5c-8a50-b73295760f7b</xr:TypeId>
+			<xr:ValueId>f6247e35-238d-4b26-91a9-e4705fae6634</xr:ValueId>
+		</xr:GeneratedType>
+		<xr:GeneratedType name="AccumulationRegisterSelection.Продажи" category="Selection">
+			<xr:TypeId>7aa5ad04-0c17-43db-ad38-ad0aee5e7393</xr:TypeId>
+			<xr:ValueId>3bb826d3-ffe0-49bb-9d48-45b449249819</xr:ValueId>
+		</xr:GeneratedType>
+		<xr:GeneratedType name="AccumulationRegisterList.Продажи" category="List">
+			<xr:TypeId>4c25fa4a-edfb-4231-9772-0fced0376320</xr:TypeId>
+			<xr:ValueId>0ea16863-8b1f-4d1f-b8b6-505d9e20bb24</xr:ValueId>
+		</xr:GeneratedType>
+		<xr:GeneratedType name="AccumulationRegisterRecordSet.Продажи" category="RecordSet">
+			<xr:TypeId>e99aaa27-c707-4b23-921b-1484fd320571</xr:TypeId>
+			<xr:ValueId>eb2ea833-8532-40bc-aacf-dfc465e96a73</xr:ValueId>
+		</xr:GeneratedType>
+		<xr:GeneratedType name="AccumulationRegisterRecordKey.Продажи" category="RecordKey">
+			<xr:TypeId>3b4226df-d09d-4221-94bc-d7ec486ca57f</xr:TypeId>
+			<xr:ValueId>0768fc73-2fa8-433f-839e-55f46075a9e5</xr:ValueId>
+		</xr:GeneratedType>
+	</InternalInfo>
+		<Properties>
+			<Name>Продажи</Name>
+			<Synonym>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Продажи</v8:content>
+			</v8:item>
+		</Synonym>
+			<Comment/>
+			<UseStandardCommands>true</UseStandardCommands>
+			<RegisterType>Turnovers</RegisterType>
+			<EnableTotalsSplitting>false</EnableTotalsSplitting>
+<StandardAttributes>
+			<xr:StandardAttribute name="Active">
+				<xr:LinkByType/>
+				<xr:FillChecking>DontCheck</xr:FillChecking>
+				<xr:MultiLine>false</xr:MultiLine>
+				<xr:FillFromFillingValue>false</xr:FillFromFillingValue>
+				<xr:CreateOnInput>Auto</xr:CreateOnInput>
+				<xr:MaxValue xsi:nil="true"/>
+				<xr:ToolTip/>
+				<xr:ExtendedEdit>false</xr:ExtendedEdit>
+				<xr:Format/>
+				<xr:ChoiceForm/>
+				<xr:QuickChoice>Auto</xr:QuickChoice>
+				<xr:ChoiceHistoryOnInput>Auto</xr:ChoiceHistoryOnInput>
+				<xr:EditFormat/>
+				<xr:PasswordMode>false</xr:PasswordMode>
+				<xr:DataHistory>Use</xr:DataHistory>
+				<xr:MarkNegatives>false</xr:MarkNegatives>
+				<xr:MinValue xsi:nil="true"/>
+				<xr:Synonym>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Активность</v8:content>
+					</v8:item>
+				</xr:Synonym>
+				<xr:Comment/>
+				<xr:FullTextSearch>Use</xr:FullTextSearch>
+				<xr:ChoiceParameterLinks/>
+				<xr:FillValue xsi:nil="true"/>
+				<xr:Mask/>
+				<xr:ChoiceParameters/>
+			</xr:StandardAttribute>
+			<xr:StandardAttribute name="Period">
+				<xr:LinkByType/>
+				<xr:FillChecking>DontCheck</xr:FillChecking>
+				<xr:MultiLine>false</xr:MultiLine>
+				<xr:FillFromFillingValue>false</xr:FillFromFillingValue>
+				<xr:CreateOnInput>Auto</xr:CreateOnInput>
+				<xr:MaxValue xsi:nil="true"/>
+				<xr:ToolTip/>
+				<xr:ExtendedEdit>false</xr:ExtendedEdit>
+				<xr:Format/>
+				<xr:ChoiceForm/>
+				<xr:QuickChoice>Auto</xr:QuickChoice>
+				<xr:ChoiceHistoryOnInput>Auto</xr:ChoiceHistoryOnInput>
+				<xr:EditFormat/>
+				<xr:PasswordMode>false</xr:PasswordMode>
+				<xr:DataHistory>Use</xr:DataHistory>
+				<xr:MarkNegatives>false</xr:MarkNegatives>
+				<xr:MinValue xsi:nil="true"/>
+				<xr:Synonym>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Период</v8:content>
+					</v8:item>
+				</xr:Synonym>
+				<xr:Comment/>
+				<xr:FullTextSearch>Use</xr:FullTextSearch>
+				<xr:ChoiceParameterLinks/>
+				<xr:FillValue xsi:nil="true"/>
+				<xr:Mask/>
+				<xr:ChoiceParameters/>
+			</xr:StandardAttribute>
+			<xr:StandardAttribute name="Recorder">
+				<xr:LinkByType/>
+				<xr:FillChecking>DontCheck</xr:FillChecking>
+				<xr:MultiLine>false</xr:MultiLine>
+				<xr:FillFromFillingValue>false</xr:FillFromFillingValue>
+				<xr:CreateOnInput>Auto</xr:CreateOnInput>
+				<xr:MaxValue xsi:nil="true"/>
+				<xr:ToolTip/>
+				<xr:ExtendedEdit>false</xr:ExtendedEdit>
+				<xr:Format/>
+				<xr:ChoiceForm/>
+				<xr:QuickChoice>Auto</xr:QuickChoice>
+				<xr:ChoiceHistoryOnInput>Auto</xr:ChoiceHistoryOnInput>
+				<xr:EditFormat/>
+				<xr:PasswordMode>false</xr:PasswordMode>
+				<xr:DataHistory>Use</xr:DataHistory>
+				<xr:MarkNegatives>false</xr:MarkNegatives>
+				<xr:MinValue xsi:nil="true"/>
+				<xr:Synonym>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Регистратор</v8:content>
+					</v8:item>
+				</xr:Synonym>
+				<xr:Comment/>
+				<xr:FullTextSearch>Use</xr:FullTextSearch>
+				<xr:ChoiceParameterLinks/>
+				<xr:FillValue xsi:nil="true"/>
+				<xr:Mask/>
+				<xr:ChoiceParameters/>
+			</xr:StandardAttribute>
+			<xr:StandardAttribute name="LineNumber">
+				<xr:LinkByType/>
+				<xr:FillChecking>DontCheck</xr:FillChecking>
+				<xr:MultiLine>false</xr:MultiLine>
+				<xr:FillFromFillingValue>false</xr:FillFromFillingValue>
+				<xr:CreateOnInput>Auto</xr:CreateOnInput>
+				<xr:MaxValue xsi:nil="true"/>
+				<xr:ToolTip/>
+				<xr:ExtendedEdit>false</xr:ExtendedEdit>
+				<xr:Format/>
+				<xr:ChoiceForm/>
+				<xr:QuickChoice>Auto</xr:QuickChoice>
+				<xr:ChoiceHistoryOnInput>Auto</xr:ChoiceHistoryOnInput>
+				<xr:EditFormat/>
+				<xr:PasswordMode>false</xr:PasswordMode>
+				<xr:DataHistory>Use</xr:DataHistory>
+				<xr:MarkNegatives>false</xr:MarkNegatives>
+				<xr:MinValue xsi:nil="true"/>
+				<xr:Synonym>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Номер строки</v8:content>
+					</v8:item>
+				</xr:Synonym>
+				<xr:Comment/>
+				<xr:FullTextSearch>Use</xr:FullTextSearch>
+				<xr:ChoiceParameterLinks/>
+				<xr:FillValue xsi:nil="true"/>
+				<xr:Mask/>
+				<xr:ChoiceParameters/>
+			</xr:StandardAttribute>
+		</StandardAttributes>
+		</Properties>
+		<ChildObjects>
+	<Resource uuid="dd578701-1927-4147-9c59-d6287c0db545">
+		<Properties>
+			<Name>Сумма</Name>
+			<Synonym>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Сумма</v8:content>
+			</v8:item>
+		</Synonym>
+			<Comment/>
+			<Type>
+			<v8:Type>xs:decimal</v8:Type>
+			<v8:NumberQualifiers>
+				<v8:Digits>15</v8:Digits>
+				<v8:FractionDigits>2</v8:FractionDigits>
+				<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+			</v8:NumberQualifiers>
+		</Type>
+			<PasswordMode>false</PasswordMode>
+			<Format/>
+			<EditFormat/>
+			<ToolTip/>
+			<MarkNegatives>false</MarkNegatives>
+			<Mask/>
+			<MultiLine>false</MultiLine>
+			<ExtendedEdit>false</ExtendedEdit>
+			<MinValue xsi:nil="true"/>
+			<MaxValue xsi:nil="true"/>
+			<FillChecking>DontCheck</FillChecking>
+			<ChoiceParameterLinks/>
+			<ChoiceParameters/>
+			<QuickChoice>Auto</QuickChoice>
+			<CreateOnInput>Auto</CreateOnInput>
+			<ChoiceForm/>
+			<LinkByType/>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+		</Properties>
+	</Resource>
+	<Dimension uuid="c3e9bd5f-7c65-4c44-9365-559c546eadd2">
+		<Properties>
+			<Name>Официант</Name>
+			<Synonym>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Официант</v8:content>
+			</v8:item>
+		</Synonym>
+			<Comment/>
+			<Type>
+			<v8:Type>cfg:CatalogRef.Официанты</v8:Type>
+		</Type>
+			<PasswordMode>false</PasswordMode>
+			<Format/>
+			<EditFormat/>
+			<ToolTip/>
+			<MarkNegatives>false</MarkNegatives>
+			<Mask/>
+			<MultiLine>false</MultiLine>
+			<ExtendedEdit>false</ExtendedEdit>
+			<MinValue xsi:nil="true"/>
+			<MaxValue xsi:nil="true"/>
+			<FillChecking>DontCheck</FillChecking>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<ChoiceParameterLinks/>
+			<ChoiceParameters/>
+			<QuickChoice>Auto</QuickChoice>
+			<CreateOnInput>Auto</CreateOnInput>
+			<ChoiceForm/>
+			<LinkByType/>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+			<Indexing>DontIndex</Indexing>
+			<Master>false</Master>
+			<MainFilter>true</MainFilter>
+			<DenyIncompleteValues>false</DenyIncompleteValues>
+		</Properties>
+	</Dimension>
+	<Dimension uuid="d1ee9165-87bf-4008-8d85-f846e7c9d6e9">
+		<Properties>
+			<Name>Блюдо</Name>
+			<Synonym>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Блюдо</v8:content>
+			</v8:item>
+		</Synonym>
+			<Comment/>
+			<Type>
+			<v8:Type>cfg:CatalogRef.Меню</v8:Type>
+		</Type>
+			<PasswordMode>false</PasswordMode>
+			<Format/>
+			<EditFormat/>
+			<ToolTip/>
+			<MarkNegatives>false</MarkNegatives>
+			<Mask/>
+			<MultiLine>false</MultiLine>
+			<ExtendedEdit>false</ExtendedEdit>
+			<MinValue xsi:nil="true"/>
+			<MaxValue xsi:nil="true"/>
+			<FillChecking>DontCheck</FillChecking>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<ChoiceParameterLinks/>
+			<ChoiceParameters/>
+			<QuickChoice>Auto</QuickChoice>
+			<CreateOnInput>Auto</CreateOnInput>
+			<ChoiceForm/>
+			<LinkByType/>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+			<Indexing>DontIndex</Indexing>
+			<Master>false</Master>
+			<MainFilter>true</MainFilter>
+			<DenyIncompleteValues>false</DenyIncompleteValues>
+		</Properties>
+	</Dimension>
+	<Dimension uuid="f9005f58-e416-4421-ac84-9889c09ddfee">
+		<Properties>
+			<Name>НомерЗаказа</Name>
+			<Synonym>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Номер заказа</v8:content>
+			</v8:item>
+		</Synonym>
+			<Comment/>
+			<Type>
+			<v8:Type>xs:decimal</v8:Type>
+			<v8:NumberQualifiers>
+				<v8:Digits>10</v8:Digits>
+				<v8:FractionDigits>0</v8:FractionDigits>
+				<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+			</v8:NumberQualifiers>
+		</Type>
+			<PasswordMode>false</PasswordMode>
+			<Format/>
+			<EditFormat/>
+			<ToolTip/>
+			<MarkNegatives>false</MarkNegatives>
+			<Mask/>
+			<MultiLine>false</MultiLine>
+			<ExtendedEdit>false</ExtendedEdit>
+			<MinValue xsi:nil="true"/>
+			<MaxValue xsi:nil="true"/>
+			<FillChecking>DontCheck</FillChecking>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<ChoiceParameterLinks/>
+			<ChoiceParameters/>
+			<QuickChoice>Auto</QuickChoice>
+			<CreateOnInput>Auto</CreateOnInput>
+			<ChoiceForm/>
+			<LinkByType/>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+			<Indexing>DontIndex</Indexing>
+			<Master>false</Master>
+			<MainFilter>true</MainFilter>
+			<DenyIncompleteValues>false</DenyIncompleteValues>
+		</Properties>
+	</Dimension>
+		</ChildObjects>
+	</AccumulationRegister>
+</MetaDataObject>

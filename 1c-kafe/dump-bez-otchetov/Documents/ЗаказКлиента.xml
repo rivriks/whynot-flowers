@@ -1,0 +1,441 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses"
+		xmlns:app="http://v8.1c.ru/8.2/managed-application/core"
+		xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config"
+		xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi"
+		xmlns:ent="http://v8.1c.ru/8.1/data/enterprise"
+		xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform"
+		xmlns:style="http://v8.1c.ru/8.1/data/ui/style"
+		xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system"
+		xmlns:v8="http://v8.1c.ru/8.1/data/core"
+		xmlns:v8ui="http://v8.1c.ru/8.1/data/ui"
+		xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web"
+		xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows"
+		xmlns:xen="http://v8.1c.ru/8.3/xcf/enums"
+		xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef"
+		xmlns:xr="http://v8.1c.ru/8.3/xcf/readable"
+		xmlns:xs="http://www.w3.org/2001/XMLSchema"
+		xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<Document uuid="abf160ef-4978-4488-aaa7-6e794d98965f">
+	<InternalInfo>
+		<xr:GeneratedType name="DocumentObject.ЗаказКлиента" category="Object">
+			<xr:TypeId>0314403e-4fdd-4924-a7aa-a396a465c5b1</xr:TypeId>
+			<xr:ValueId>75259c40-6264-4a8c-bbef-dfaf138cc9d9</xr:ValueId>
+		</xr:GeneratedType>
+		<xr:GeneratedType name="DocumentRef.ЗаказКлиента" category="Ref">
+			<xr:TypeId>7ac2ff8e-b683-46e3-86c2-6da5f5ab9472</xr:TypeId>
+			<xr:ValueId>a54b0f43-4a8e-4313-8ced-1af1c61553aa</xr:ValueId>
+		</xr:GeneratedType>
+		<xr:GeneratedType name="DocumentSelection.ЗаказКлиента" category="Selection">
+			<xr:TypeId>130a4d5d-3f73-407f-9c2d-5b9a20fe51ec</xr:TypeId>
+			<xr:ValueId>99e9fdb2-cc37-4593-9896-d6452c06890d</xr:ValueId>
+		</xr:GeneratedType>
+		<xr:GeneratedType name="DocumentList.ЗаказКлиента" category="List">
+			<xr:TypeId>8ce9a5a5-6353-48f3-95f0-d2a94a68637f</xr:TypeId>
+			<xr:ValueId>77be8962-3768-49ce-90d4-131815dfa18b</xr:ValueId>
+		</xr:GeneratedType>
+		<xr:GeneratedType name="DocumentManager.ЗаказКлиента" category="Manager">
+			<xr:TypeId>ed901af4-d58d-42be-b86b-9bc67b1466fd</xr:TypeId>
+			<xr:ValueId>34342b6d-598b-42e4-a594-0a9973a222ea</xr:ValueId>
+		</xr:GeneratedType>
+	</InternalInfo>
+		<Properties>
+			<Name>ЗаказКлиента</Name>
+			<Synonym>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Заказ клиента</v8:content>
+			</v8:item>
+		</Synonym>
+			<Comment/>
+			<UseStandardCommands>true</UseStandardCommands>
+			<NumberType>String</NumberType>
+			<NumberLength>9</NumberLength>
+			<NumberAllowedLength>Variable</NumberAllowedLength>
+			<NumberPeriodicity>Nonperiodical</NumberPeriodicity>
+			<CheckUnique>true</CheckUnique>
+			<Autonumbering>true</Autonumbering>
+			<Posting>Allow</Posting>
+			<RealTimePosting>Deny</RealTimePosting>
+			<RegisterRecordsDeletion>AutoDeleteOnUnpost</RegisterRecordsDeletion>
+			<RegisterRecordsWritingOnPost>WriteSelected</RegisterRecordsWritingOnPost>
+			<SequenceFilling>AutoFill</SequenceFilling>
+			<RegisterRecords/>
+			<BasedOn/>
+<StandardAttributes>
+			<xr:StandardAttribute name="Ref">
+				<xr:LinkByType/>
+				<xr:FillChecking>DontCheck</xr:FillChecking>
+				<xr:MultiLine>false</xr:MultiLine>
+				<xr:FillFromFillingValue>false</xr:FillFromFillingValue>
+				<xr:CreateOnInput>Auto</xr:CreateOnInput>
+				<xr:MaxValue xsi:nil="true"/>
+				<xr:ToolTip/>
+				<xr:ExtendedEdit>false</xr:ExtendedEdit>
+				<xr:Format/>
+				<xr:ChoiceForm/>
+				<xr:QuickChoice>Auto</xr:QuickChoice>
+				<xr:ChoiceHistoryOnInput>Auto</xr:ChoiceHistoryOnInput>
+				<xr:EditFormat/>
+				<xr:PasswordMode>false</xr:PasswordMode>
+				<xr:DataHistory>Use</xr:DataHistory>
+				<xr:MarkNegatives>false</xr:MarkNegatives>
+				<xr:MinValue xsi:nil="true"/>
+				<xr:Synonym>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Ссылка</v8:content>
+					</v8:item>
+				</xr:Synonym>
+				<xr:Comment/>
+				<xr:FullTextSearch>Use</xr:FullTextSearch>
+				<xr:ChoiceParameterLinks/>
+				<xr:FillValue xsi:nil="true"/>
+				<xr:Mask/>
+				<xr:ChoiceParameters/>
+			</xr:StandardAttribute>
+			<xr:StandardAttribute name="DeletionMark">
+				<xr:LinkByType/>
+				<xr:FillChecking>DontCheck</xr:FillChecking>
+				<xr:MultiLine>false</xr:MultiLine>
+				<xr:FillFromFillingValue>false</xr:FillFromFillingValue>
+				<xr:CreateOnInput>Auto</xr:CreateOnInput>
+				<xr:MaxValue xsi:nil="true"/>
+				<xr:ToolTip/>
+				<xr:ExtendedEdit>false</xr:ExtendedEdit>
+				<xr:Format/>
+				<xr:ChoiceForm/>
+				<xr:QuickChoice>Auto</xr:QuickChoice>
+				<xr:ChoiceHistoryOnInput>Auto</xr:ChoiceHistoryOnInput>
+				<xr:EditFormat/>
+				<xr:PasswordMode>false</xr:PasswordMode>
+				<xr:DataHistory>Use</xr:DataHistory>
+				<xr:MarkNegatives>false</xr:MarkNegatives>
+				<xr:MinValue xsi:nil="true"/>
+				<xr:Synonym>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Пометка удаления</v8:content>
+					</v8:item>
+				</xr:Synonym>
+				<xr:Comment/>
+				<xr:FullTextSearch>Use</xr:FullTextSearch>
+				<xr:ChoiceParameterLinks/>
+				<xr:FillValue xsi:nil="true"/>
+				<xr:Mask/>
+				<xr:ChoiceParameters/>
+			</xr:StandardAttribute>
+			<xr:StandardAttribute name="Date">
+				<xr:LinkByType/>
+				<xr:FillChecking>DontCheck</xr:FillChecking>
+				<xr:MultiLine>false</xr:MultiLine>
+				<xr:FillFromFillingValue>false</xr:FillFromFillingValue>
+				<xr:CreateOnInput>Auto</xr:CreateOnInput>
+				<xr:MaxValue xsi:nil="true"/>
+				<xr:ToolTip/>
+				<xr:ExtendedEdit>false</xr:ExtendedEdit>
+				<xr:Format/>
+				<xr:ChoiceForm/>
+				<xr:QuickChoice>Auto</xr:QuickChoice>
+				<xr:ChoiceHistoryOnInput>Auto</xr:ChoiceHistoryOnInput>
+				<xr:EditFormat/>
+				<xr:PasswordMode>false</xr:PasswordMode>
+				<xr:DataHistory>Use</xr:DataHistory>
+				<xr:MarkNegatives>false</xr:MarkNegatives>
+				<xr:MinValue xsi:nil="true"/>
+				<xr:Synonym>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Дата</v8:content>
+					</v8:item>
+				</xr:Synonym>
+				<xr:Comment/>
+				<xr:FullTextSearch>Use</xr:FullTextSearch>
+				<xr:ChoiceParameterLinks/>
+				<xr:FillValue xsi:nil="true"/>
+				<xr:Mask/>
+				<xr:ChoiceParameters/>
+			</xr:StandardAttribute>
+			<xr:StandardAttribute name="Number">
+				<xr:LinkByType/>
+				<xr:FillChecking>DontCheck</xr:FillChecking>
+				<xr:MultiLine>false</xr:MultiLine>
+				<xr:FillFromFillingValue>false</xr:FillFromFillingValue>
+				<xr:CreateOnInput>Auto</xr:CreateOnInput>
+				<xr:MaxValue xsi:nil="true"/>
+				<xr:ToolTip/>
+				<xr:ExtendedEdit>false</xr:ExtendedEdit>
+				<xr:Format/>
+				<xr:ChoiceForm/>
+				<xr:QuickChoice>Auto</xr:QuickChoice>
+				<xr:ChoiceHistoryOnInput>Auto</xr:ChoiceHistoryOnInput>
+				<xr:EditFormat/>
+				<xr:PasswordMode>false</xr:PasswordMode>
+				<xr:DataHistory>Use</xr:DataHistory>
+				<xr:MarkNegatives>false</xr:MarkNegatives>
+				<xr:MinValue xsi:nil="true"/>
+				<xr:Synonym>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Номер</v8:content>
+					</v8:item>
+				</xr:Synonym>
+				<xr:Comment/>
+				<xr:FullTextSearch>Use</xr:FullTextSearch>
+				<xr:ChoiceParameterLinks/>
+				<xr:FillValue xsi:nil="true"/>
+				<xr:Mask/>
+				<xr:ChoiceParameters/>
+			</xr:StandardAttribute>
+			<xr:StandardAttribute name="Posted">
+				<xr:LinkByType/>
+				<xr:FillChecking>DontCheck</xr:FillChecking>
+				<xr:MultiLine>false</xr:MultiLine>
+				<xr:FillFromFillingValue>false</xr:FillFromFillingValue>
+				<xr:CreateOnInput>Auto</xr:CreateOnInput>
+				<xr:MaxValue xsi:nil="true"/>
+				<xr:ToolTip/>
+				<xr:ExtendedEdit>false</xr:ExtendedEdit>
+				<xr:Format/>
+				<xr:ChoiceForm/>
+				<xr:QuickChoice>Auto</xr:QuickChoice>
+				<xr:ChoiceHistoryOnInput>Auto</xr:ChoiceHistoryOnInput>
+				<xr:EditFormat/>
+				<xr:PasswordMode>false</xr:PasswordMode>
+				<xr:DataHistory>Use</xr:DataHistory>
+				<xr:MarkNegatives>false</xr:MarkNegatives>
+				<xr:MinValue xsi:nil="true"/>
+				<xr:Synonym>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Проведён</v8:content>
+					</v8:item>
+				</xr:Synonym>
+				<xr:Comment/>
+				<xr:FullTextSearch>Use</xr:FullTextSearch>
+				<xr:ChoiceParameterLinks/>
+				<xr:FillValue xsi:nil="true"/>
+				<xr:Mask/>
+				<xr:ChoiceParameters/>
+			</xr:StandardAttribute>
+		</StandardAttributes>
+		</Properties>
+		<ChildObjects>
+	<Attribute uuid="cff1e5d5-c920-4faf-82d0-de46a8d583ea">
+		<Properties>
+			<Name>НомерЗаказа</Name>
+			<Synonym>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Номер заказа</v8:content>
+			</v8:item>
+		</Synonym>
+			<Comment/>
+			<Type>
+			<v8:Type>xs:decimal</v8:Type>
+			<v8:NumberQualifiers>
+				<v8:Digits>10</v8:Digits>
+				<v8:FractionDigits>0</v8:FractionDigits>
+				<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+			</v8:NumberQualifiers>
+		</Type>
+			<PasswordMode>false</PasswordMode>
+			<Format/>
+			<EditFormat/>
+			<ToolTip/>
+			<MarkNegatives>false</MarkNegatives>
+			<Mask/>
+			<MultiLine>false</MultiLine>
+			<ExtendedEdit>false</ExtendedEdit>
+			<MinValue xsi:nil="true"/>
+			<MaxValue xsi:nil="true"/>
+			<FillFromFillingValue>false</FillFromFillingValue>
+			<FillValue xsi:nil="true"/>
+			<FillChecking>DontCheck</FillChecking>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<ChoiceParameterLinks/>
+			<ChoiceParameters/>
+			<QuickChoice>Auto</QuickChoice>
+			<CreateOnInput>Auto</CreateOnInput>
+			<ChoiceForm/>
+			<LinkByType/>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+			<Indexing>DontIndex</Indexing>
+			<FullTextSearch>Use</FullTextSearch>
+			<DataHistory>Use</DataHistory>
+		</Properties>
+	</Attribute>
+	<Attribute uuid="9b11089f-7895-43c2-9cb4-3159b16088b1">
+		<Properties>
+			<Name>Официант</Name>
+			<Synonym>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Официант</v8:content>
+			</v8:item>
+		</Synonym>
+			<Comment/>
+			<Type>
+			<v8:Type>cfg:CatalogRef.Официанты</v8:Type>
+		</Type>
+			<PasswordMode>false</PasswordMode>
+			<Format/>
+			<EditFormat/>
+			<ToolTip/>
+			<MarkNegatives>false</MarkNegatives>
+			<Mask/>
+			<MultiLine>false</MultiLine>
+			<ExtendedEdit>false</ExtendedEdit>
+			<MinValue xsi:nil="true"/>
+			<MaxValue xsi:nil="true"/>
+			<FillFromFillingValue>false</FillFromFillingValue>
+			<FillValue xsi:nil="true"/>
+			<FillChecking>ShowError</FillChecking>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<ChoiceParameterLinks/>
+			<ChoiceParameters/>
+			<QuickChoice>Auto</QuickChoice>
+			<CreateOnInput>Auto</CreateOnInput>
+			<ChoiceForm/>
+			<LinkByType/>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+			<Indexing>DontIndex</Indexing>
+			<FullTextSearch>Use</FullTextSearch>
+			<DataHistory>Use</DataHistory>
+		</Properties>
+	</Attribute>
+	<TabularSection uuid="1ac0dd9e-6bf3-466c-b208-4efaa557693b">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentTabularSection.ЗаказКлиента.Блюда" category="TabularSection">
+				<xr:TypeId>c5ebec1b-f691-486f-9081-d5b954b74f0f</xr:TypeId>
+				<xr:ValueId>b3262d0a-1832-4a58-9621-b710c74d9b2e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentTabularSectionRow.ЗаказКлиента.Блюда" category="TabularSectionRow">
+				<xr:TypeId>f0c8d1e4-11ce-4b09-86e5-664f95a4650f</xr:TypeId>
+				<xr:ValueId>e225def7-8ffb-479f-b713-066d6f55a0ef</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>Блюда</Name>
+			<Synonym>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Блюда</v8:content>
+			</v8:item>
+		</Synonym>
+			<Comment/>
+			<ToolTip/>
+			<FillChecking>DontCheck</FillChecking>
+			<StandardAttributes>
+			<xr:StandardAttribute name="LineNumber">
+				<xr:LinkByType/>
+				<xr:FillChecking>DontCheck</xr:FillChecking>
+				<xr:MultiLine>false</xr:MultiLine>
+				<xr:FillFromFillingValue>false</xr:FillFromFillingValue>
+				<xr:CreateOnInput>Auto</xr:CreateOnInput>
+				<xr:MaxValue xsi:nil="true"/>
+				<xr:ToolTip/>
+				<xr:ExtendedEdit>false</xr:ExtendedEdit>
+				<xr:Format/>
+				<xr:ChoiceForm/>
+				<xr:QuickChoice>Auto</xr:QuickChoice>
+				<xr:ChoiceHistoryOnInput>Auto</xr:ChoiceHistoryOnInput>
+				<xr:EditFormat/>
+				<xr:PasswordMode>false</xr:PasswordMode>
+				<xr:DataHistory>Use</xr:DataHistory>
+				<xr:MarkNegatives>false</xr:MarkNegatives>
+				<xr:MinValue xsi:nil="true"/>
+				<xr:Synonym>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Номер строки</v8:content>
+					</v8:item>
+				</xr:Synonym>
+				<xr:Comment/>
+				<xr:FullTextSearch>Use</xr:FullTextSearch>
+				<xr:ChoiceParameterLinks/>
+				<xr:FillValue xsi:nil="true"/>
+				<xr:Mask/>
+				<xr:ChoiceParameters/>
+			</xr:StandardAttribute>
+		</StandardAttributes>
+		</Properties>
+		<ChildObjects>
+	<Attribute uuid="f3101ba0-2763-4c4d-8de4-39b0986c8e42">
+		<Properties>
+			<Name>Блюдо</Name>
+			<Synonym>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Блюдо</v8:content>
+			</v8:item>
+		</Synonym>
+			<Comment/>
+			<Type>
+			<v8:Type>cfg:CatalogRef.Меню</v8:Type>
+		</Type>
+			<PasswordMode>false</PasswordMode>
+			<Format/>
+			<EditFormat/>
+			<ToolTip/>
+			<MarkNegatives>false</MarkNegatives>
+			<Mask/>
+			<MultiLine>false</MultiLine>
+			<ExtendedEdit>false</ExtendedEdit>
+			<MinValue xsi:nil="true"/>
+			<MaxValue xsi:nil="true"/>
+			<FillChecking>ShowError</FillChecking>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<ChoiceParameterLinks/>
+			<ChoiceParameters/>
+			<QuickChoice>Auto</QuickChoice>
+			<CreateOnInput>Auto</CreateOnInput>
+			<ChoiceForm/>
+			<LinkByType/>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+		</Properties>
+	</Attribute>
+	<Attribute uuid="d5139928-5cf7-4426-ba8a-2cf2a072d04e">
+		<Properties>
+			<Name>Количество</Name>
+			<Synonym>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Количество</v8:content>
+			</v8:item>
+		</Synonym>
+			<Comment/>
+			<Type>
+			<v8:Type>xs:decimal</v8:Type>
+			<v8:NumberQualifiers>
+				<v8:Digits>10</v8:Digits>
+				<v8:FractionDigits>0</v8:FractionDigits>
+				<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+			</v8:NumberQualifiers>
+		</Type>
+			<PasswordMode>false</PasswordMode>
+			<Format/>
+			<EditFormat/>
+			<ToolTip/>
+			<MarkNegatives>false</MarkNegatives>
+			<Mask/>
+			<MultiLine>false</MultiLine>
+			<ExtendedEdit>false</ExtendedEdit>
+			<MinValue xsi:nil="true"/>
+			<MaxValue xsi:nil="true"/>
+			<FillChecking>DontCheck</FillChecking>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<ChoiceParameterLinks/>
+			<ChoiceParameters/>
+			<QuickChoice>Auto</QuickChoice>
+			<CreateOnInput>Auto</CreateOnInput>
+			<ChoiceForm/>
+			<LinkByType/>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+		</Properties>
+	</Attribute>
+		</ChildObjects>
+	</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

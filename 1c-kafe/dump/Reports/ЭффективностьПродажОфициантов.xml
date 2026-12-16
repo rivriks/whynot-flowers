@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses"
+		xmlns:app="http://v8.1c.ru/8.2/managed-application/core"
+		xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config"
+		xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi"
+		xmlns:ent="http://v8.1c.ru/8.1/data/enterprise"
+		xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform"
+		xmlns:style="http://v8.1c.ru/8.1/data/ui/style"
+		xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system"
+		xmlns:v8="http://v8.1c.ru/8.1/data/core"
+		xmlns:v8ui="http://v8.1c.ru/8.1/data/ui"
+		xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web"
+		xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows"
+		xmlns:xen="http://v8.1c.ru/8.3/xcf/enums"
+		xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef"
+		xmlns:xr="http://v8.1c.ru/8.3/xcf/readable"
+		xmlns:xs="http://www.w3.org/2001/XMLSchema"
+		xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.17">
+	<Report uuid="acf9f9af-3e97-4def-bbe5-d75855cf23de">
+	<InternalInfo>
+		<xr:GeneratedType name="ReportObject.ЭффективностьПродажОфициантов" category="Object">
+			<xr:TypeId>dfbf6d1c-2c4b-469f-b9da-755023fd29fd</xr:TypeId>
+			<xr:ValueId>fad5cac9-d044-4257-a198-ca9e6ee22732</xr:ValueId>
+		</xr:GeneratedType>
+		<xr:GeneratedType name="ReportManager.ЭффективностьПродажОфициантов" category="Manager">
+			<xr:TypeId>c8d77124-fe43-43c4-87c7-ac0b99cb1eef</xr:TypeId>
+			<xr:ValueId>f0efb2d7-9007-40bd-9bea-97e8a57c6a8c</xr:ValueId>
+		</xr:GeneratedType>
+	</InternalInfo>
+		<Properties>
+			<Name>ЭффективностьПродажОфициантов</Name>
+			<Synonym>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Эффективность продаж официантов</v8:content>
+			</v8:item>
+		</Synonym>
+			<Comment/>
+			<UseStandardCommands>true</UseStandardCommands>
+			<MainDataCompositionSchema>Report.ЭффективностьПродажОфициантов.Template.ОсновнаяСхемаКомпоновкиДанных</MainDataCompositionSchema>
+		</Properties>
+		<ChildObjects>
+			<Template uuid="59f6cfd1-1ebe-4d30-b300-23eb173b67a4">
+				<Properties>
+					<Name>ОсновнаяСхемаКомпоновкиДанных</Name>
+					<Synonym>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Основная схема компоновки данных</v8:content>
+			</v8:item>
+		</Synonym>
+					<Comment/>
+					<TemplateType>DataCompositionSchema</TemplateType>
+				</Properties>
+			</Template>
+		</ChildObjects>
+	</Report>
+</MetaDataObject>

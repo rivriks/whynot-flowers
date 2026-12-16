@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo"
+		xmlns:xen="http://v8.1c.ru/8.3/xcf/enums"
+		xmlns:xs="http://www.w3.org/2001/XMLSchema"
+		xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+		format="Hierarchical" version="2.17">
+	<ConfigVersions>
+		<Metadata name="Configuration" id="d22026be-0a88-4f69-81c5-048cacf55562" configVersion="989bc7f201e44091abe836923e7a576b00000000"/>
+		<Metadata name="Language.Русский" id="bf55eb37-02fb-4ab7-a3ba-80aaba3e1264" configVersion="a7504bec499e441db483974a84a16e8600000000"/>
+		<Metadata name="Catalog.Кафе" id="13d23975-79e9-4f96-9eb2-3994421a60fe" configVersion="003f2d834c2b403ca8b7744212ce620e00000000"/>
+		<Metadata name="Catalog.Меню" id="40033908-0408-4c57-b0a1-87a7576c17b5" configVersion="0ac2bad8ef644dd396668108072e7f7200000000"/>
+		<Metadata name="Catalog.Официанты" id="4a87dc01-2731-4f71-b571-566181fa2dfc" configVersion="a86e88d9b2e04066a3c34c6f9de2d44700000000"/>
+		<Metadata name="Document.ЗаказКлиента" id="abf160ef-4978-4488-aaa7-6e794d98965f" configVersion="eacfc30eb4c740d4945b31e65275408f00000000"/>
+		<Metadata name="Document.ЗаказКлиента.ObjectModule" id="abf160ef-4978-4488-aaa7-6e794d98965f.1" configVersion="33b9f80e245f42a0bb9a374443d8411700000000"/>
+		<Metadata name="Document.ПодачаЗаказа" id="df9b4d50-f1ed-477b-8925-bbcd5eaf018c" configVersion="fd02b772f50b462b909e165e054d67d200000000"/>
+		<Metadata name="Document.ПодачаЗаказа.ObjectModule" id="df9b4d50-f1ed-477b-8925-bbcd5eaf018c.1" configVersion="d58f996285634a55a592368234e6215200000000"/>
+		<Metadata name="Document.ОплатаОтКлиента" id="be5ac658-d525-494f-bf59-2066e31d4303" configVersion="4767f3814d79405f8afe77fa2085130b00000000"/>
+		<Metadata name="Document.ОплатаОтКлиента.ObjectModule" id="be5ac658-d525-494f-bf59-2066e31d4303.1" configVersion="8804ebde2505466c8900ab1360b0722b00000000"/>
+		<Metadata name="Document.ОплатаОтКлиента.ManagerModule" id="be5ac658-d525-494f-bf59-2066e31d4303.2" configVersion="57939260da074cdfa528b5b73bd03aa200000000"/>
+		<Metadata name="Document.ОплатаОтКлиента.Command.ОплатаПечать" id="50503bbb-e9c0-40b6-9877-15856bee6d72" configVersion="bd142864968a4453a767bd233d58859500000000"/>
+		<Metadata name="AccumulationRegister.Продажи" id="cc2a0efa-91b4-43e1-90ba-01799dff58f8" configVersion="ef36b92d68c04e84b0150dced0cedca400000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
